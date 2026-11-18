@@ -4,9 +4,9 @@ import { budgets, getCopyText, getRecommendation, tasks } from '../src/data/reco
 
 const expected = {
   computer: ['astra', 'astra', null],
-  audiovisual: ['opus', 'opus', 'sol'],
-  architecture: ['sol', 'opus', 'sol'],
-  coding: ['sol', 'opus', 'haiku'],
+  audiovisual: ['opus', 'fable', 'sol'],
+  architecture: ['sol', 'fable', 'sol'],
+  coding: ['sol', 'fable', 'haiku'],
   routine: ['haiku', 'haiku', 'haiku'],
 } as const
 

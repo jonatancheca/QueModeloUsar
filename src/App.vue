@@ -194,7 +194,7 @@ onUnmounted(() => {
 
     <footer class="site-footer flex items-start justify-between gap-4">
       <p>Menos comparar. <strong>Más crear.</strong></p>
-      <div class="footer-meta"><span>Selección editorial · <time :datetime="updatedAt">09 oct 2026</time></span><span>Guía estática. Los modelos cambian; las buenas preguntas, no.</span></div>
+      <div class="footer-meta"><span>Selección editorial · <time :datetime="updatedAt">18 nov 2026</time></span><span>Guía estática. Los modelos cambian; las buenas preguntas, no.</span></div>
     </footer>
 
     <div v-if="celebrating" :key="confettiKey" class="confetti" aria-hidden="true">

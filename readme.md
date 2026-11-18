@@ -34,7 +34,7 @@ La vista de escritorio reúne el selector de presupuesto y las cinco tareas en u
 
 ### Sobre las recomendaciones
 
-La selección es editorial y está fechada en la propia web; la versión actual corresponde al **9 de octubre de 2026**. No consulta rankings ni precios en tiempo real, ni ejecuta los modelos: te ayuda a decidir con cuál trabajar. Las capturas reflejan esa selección.
+La selección es editorial y está fechada en la propia web; la versión actual corresponde al **18 de noviembre de 2026**. No consulta rankings ni precios en tiempo real, ni ejecuta los modelos: te ayuda a decidir con cuál trabajar. Las capturas muestran la selección del 9 de octubre de 2026.
 
 ## Desarrollo
 
