@@ -1,6 +1,6 @@
 export type Budget = 'balanced' | 'unlimited' | 'cheap'
 export type TaskId = 'computer' | 'audiovisual' | 'architecture' | 'coding' | 'routine'
-export type ModelId = 'astra' | 'opus' | 'fable' | 'sol' | 'haiku'
+export type ModelId = 'astra' | 'opus' | 'fable' | 'sol' | 'haiku' | 'sonnet'
 
 export const updatedAt = '2026-11-18'
 
@@ -26,6 +26,10 @@ export const models: Record<ModelId, { name: string; provider: string; effort?: 
   sol: {
     name: 'Sol 6.2', provider: 'OpenAI',
     detail: 'La elección de esta guía para equilibrar coste y resultado en arquitectura y programación, y para contenido audiovisual en modo ahorro.',
+  },
+  sonnet: {
+    name: 'Sonnet 5.5', provider: 'Anthropic',
+    detail: 'La elección de esta guía para tareas sencillas en el modo Sin límites.',
   },
   haiku: {
     name: 'Haiku 5.5', provider: 'Anthropic',
@@ -69,8 +73,8 @@ export const tasks: {
     id: 'routine', title: 'Una tarea rapidita',
     description: 'Un commit, un pequeño cambio, un trámite. Hecho.',
     examples: ['Preparar un commit', 'Renombrar algo', 'Hacer un cambio sencillo'],
-    choices: { balanced: 'haiku' },
-    note: 'Haiku 5.5 de Anthropic en los tres presupuestos.',
+    choices: { balanced: 'haiku', unlimited: 'sonnet' },
+    note: 'Usa Sonnet 5.5 en Sin límites y Haiku 5.5 en Equilibrado o Modo ahorro.',
   },
 ]
 

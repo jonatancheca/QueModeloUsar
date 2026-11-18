@@ -9,13 +9,14 @@ const names: Record<ModelId, string> = {
   fable: 'Clawd, mascota de Claude',
   sol: 'Mascota de Sol',
   haiku: 'Clawd, mascota de Claude',
+  sonnet: 'Clawd, mascota de Claude',
 }
 const label = computed(() => names[props.model])
 </script>
 
 <template>
   <svg class="model-mascot" :class="`mascot-${model}`" :data-model="model" viewBox="0 0 64 64" fill="none" role="img" :aria-label="label" focusable="false">
-    <g v-if="model === 'opus' || model === 'fable' || model === 'haiku'" class="mascot-body" fill="#c97555" shape-rendering="crispEdges">
+    <g v-if="model === 'opus' || model === 'fable' || model === 'haiku' || model === 'sonnet'" class="mascot-body" fill="#c97555" shape-rendering="crispEdges">
       <path d="M14 16h36v6h6v18h-6v8h-6v-8h-6v8h-6v-8h-6v8h-6v-8h-6v-8H8V22h6Z" />
       <path d="M8 26H4v10h4m48-10h4v10h-4" />
       <g class="mascot-eyes" fill="#20211f"><path d="M23 24h4v9h-4zm15 0h4v9h-4Z" /></g>

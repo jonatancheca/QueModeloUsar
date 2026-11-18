@@ -82,7 +82,7 @@ Abre [http://127.0.0.1:3005](http://127.0.0.1:3005). El puerto es fijo: si está
 Al editar las recomendaciones, conserva estas reglas o actualiza también sus pruebas:
 
 - Si una tarea no tiene una elección específica para un presupuesto, se mantiene su opción equilibrada.
-- Haiku 5.5 de Anthropic se recomienda para Picar código en Modo ahorro y Una tarea rapidita en los tres presupuestos.
+- Haiku 5.5 de Anthropic se recomienda para Picar código en Modo ahorro y Una tarea rapidita en Equilibrado o Modo ahorro. En Sin límites, Una tarea rapidita recomienda Sonnet 5.5.
 - Usar la computadora en Modo ahorro muestra «ni se te ocurra», sin recomendar un modelo ni mostrar ejemplos.
 
 Actualiza también la fecha visible en `src/App.vue` cuando cambies la fecha editorial de los datos.

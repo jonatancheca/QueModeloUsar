@@ -7,7 +7,7 @@ const expected = {
   audiovisual: ['opus', 'fable', 'sol'],
   architecture: ['sol', 'fable', 'sol'],
   coding: ['sol', 'fable', 'haiku'],
-  routine: ['haiku', 'haiku', 'haiku'],
+  routine: ['haiku', 'sonnet', 'haiku'],
 } as const
 
 for (const task of tasks) {
@@ -16,8 +16,8 @@ for (const task of tasks) {
       const recommendation = getRecommendation(task.id, budget.id)
       assert.equal(recommendation.id, expected[task.id][index])
       assert.ok(recommendation.name)
-      if (recommendation.id === 'haiku') {
-        assert.equal(recommendation.name, 'Haiku 5.5')
+      if (recommendation.id === 'haiku' || recommendation.id === 'sonnet') {
+        assert.equal(recommendation.name, recommendation.id === 'haiku' ? 'Haiku 5.5' : 'Sonnet 5.5')
         assert.equal(recommendation.provider, 'Anthropic')
         assert.equal(recommendation.effort, undefined)
       }
