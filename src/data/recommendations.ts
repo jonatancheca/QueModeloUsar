@@ -12,7 +12,7 @@ export const budgets: { id: Budget; title: string; subtitle: string; icon: strin
 
 export const models: Record<ModelId, { name: string; provider: string; effort?: string; detail: string }> = {
   astra: {
-    name: 'Astra 6.2', provider: 'OpenAI',
+    name: 'Astra 6.3', provider: 'OpenAI',
     detail: 'La elección de esta guía para trabajar con interfaces, navegar y encadenar acciones en una computadora.',
   },
   opus: {
@@ -46,7 +46,7 @@ export const tasks: {
     description: 'Navegar, hacer clic y dejar que la IA se encargue.',
     examples: ['Manejar un navegador', 'Rellenar formularios', 'Automatizar una interfaz'],
     choices: { balanced: 'astra' },
-    note: 'Para esta tarea, usa Astra 6.2 en Equilibrado o Sin límites.',
+    note: 'Para esta tarea, usa Astra 6.3 en Equilibrado o Sin límites.',
   },
   {
     id: 'audiovisual', title: 'Contenido audiovisual',
