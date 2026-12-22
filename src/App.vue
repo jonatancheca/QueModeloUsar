@@ -121,7 +121,7 @@ onUnmounted(() => {
         <span>qué modelo<span class="brand-end"> usar.</span></span>
       </a>
       <div class="header-actions flex items-center gap-5">
-        <span class="update-label"><span class="status-dot"></span> AL DÍA · 09 OCT 2026</span>
+        <span class="update-label"><span class="status-dot"></span> AL DÍA · <time :datetime="updatedAt">{{ updatedAtLabel.toUpperCase() }}</time></span>
         <button class="sound-toggle flex items-center gap-2" type="button" :aria-pressed="soundEnabled" :aria-label="soundEnabled ? 'Desactivar sonido' : 'Activar sonido'" :disabled="soundUnavailable" @click="toggleSound">
           <component :is="soundEnabled ? Volume2 : VolumeX" :size="17" :stroke-width="1.8" />
           <span>Sonido <strong>{{ soundUnavailable ? 'N/D' : soundEnabled ? 'ON' : 'OFF' }}</strong></span>
