@@ -16,7 +16,7 @@ export const models: Record<ModelId, { name: string; provider: string; effort?: 
     detail: 'La elección de esta guía para trabajar con interfaces, navegar y encadenar acciones en una computadora.',
   },
   opus: {
-    name: 'Opus 5.5', provider: 'Anthropic',
+    name: 'Opus 5.6', provider: 'Anthropic',
     detail: 'La elección de esta guía para contenido audiovisual con presupuesto equilibrado.',
   },
   fable: {
@@ -53,7 +53,7 @@ export const tasks: {
     description: 'Ideas, guiones y contenido que se ve y se escucha.',
     examples: ['Preparar un guion', 'Desarrollar una pieza audiovisual', 'Trabajar una dirección creativa'],
     choices: { balanced: 'opus', unlimited: 'fable', cheap: 'sol' },
-    note: 'En modo ahorro, usa Sol 6.2. En Equilibrado, usa Opus 5.5. En Sin límites, usa Fable 5.2.',
+    note: 'En modo ahorro, usa Sol 6.2. En Equilibrado, usa Opus 5.6. En Sin límites, usa Fable 5.2.',
   },
   {
     id: 'architecture', title: 'Pensar la arquitectura',
