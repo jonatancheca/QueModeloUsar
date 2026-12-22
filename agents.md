@@ -3,3 +3,4 @@
 - When the user says `haz la issue <number>`, implement and validate it, commit with the issue ID, push to `develop`, close the issue, and verify the issue is closed. An explicit delivery instruction in the same request overrides this default.
 - `gh auth status` can falsely report an invalid token inside the sandbox. Verify access with the requested read-only `gh issue view <number>` command using network escalation; request reauthentication only if that command returns an authentication error. Treat proxy connection failures as environment failures, not expired credentials.
 - on commit add the github issue(s) id(s) with a #ID #ID2 - description of the task, if no there is no github issue then don't put the #
+- Before every deployment, update `updatedAt` in `src/data/recommendations.ts` to the current local date (YYYY-MM-DD), include it in the commit, and verify that the deployed website displays it.

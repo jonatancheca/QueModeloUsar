@@ -34,7 +34,7 @@ La vista de escritorio reúne el selector de presupuesto y las cinco tareas en u
 
 ### Sobre las recomendaciones
 
-La selección es editorial y está fechada en la propia web; la versión actual corresponde al **18 de noviembre de 2026**. No consulta rankings ni precios en tiempo real, ni ejecuta los modelos: te ayuda a decidir con cuál trabajar. Las capturas muestran la selección del 9 de octubre de 2026.
+La selección es editorial y su fecha de actualización aparece en la propia web. No consulta rankings ni precios en tiempo real, ni ejecuta los modelos: te ayuda a decidir con cuál trabajar. Las capturas muestran la selección del 9 de octubre de 2026.
 
 ## Desarrollo
 
@@ -82,10 +82,10 @@ Abre [http://127.0.0.1:3005](http://127.0.0.1:3005). El puerto es fijo: si está
 Al editar las recomendaciones, conserva estas reglas o actualiza también sus pruebas:
 
 - Si una tarea no tiene una elección específica para un presupuesto, se mantiene su opción equilibrada.
-- Haiku 5.5 de Anthropic se recomienda para Picar código en Modo ahorro y Una tarea rapidita en Equilibrado o Modo ahorro. En Sin límites, Una tarea rapidita recomienda Sonnet 5.5.
+- Haiku 5.5 de Anthropic se recomienda para Picar código en Modo ahorro y Una tarea rapidita en Equilibrado o Modo ahorro. En Sin límites, Una tarea rapidita recomienda Sonnet 5.6.
 - Usar la computadora en Modo ahorro muestra «ni se te ocurra», sin recomendar un modelo ni mostrar ejemplos.
 
-Actualiza también la fecha visible en `src/App.vue` cuando cambies la fecha editorial de los datos.
+Antes de cada despliegue, actualiza `updatedAt` en `src/data/recommendations.ts` a la fecha local del día. La fecha visible se obtiene automáticamente de ese valor.
 
 La interfaz debe seguir funcionando si el navegador bloquea almacenamiento, sonido o portapapeles. Las animaciones de las mascotas respetan `prefers-reduced-motion`.
 

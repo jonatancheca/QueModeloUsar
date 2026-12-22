@@ -2,7 +2,7 @@ export type Budget = 'balanced' | 'unlimited' | 'cheap'
 export type TaskId = 'computer' | 'audiovisual' | 'architecture' | 'coding' | 'routine'
 export type ModelId = 'astra' | 'opus' | 'fable' | 'sol' | 'haiku' | 'sonnet'
 
-export const updatedAt = '2026-11-18'
+export const updatedAt = '2026-12-22'
 
 export const budgets: { id: Budget; title: string; subtitle: string; icon: string }[] = [
   { id: 'balanced', title: 'Equilibrado', subtitle: 'El mejor coste / beneficio', icon: 'scale' },
@@ -28,7 +28,7 @@ export const models: Record<ModelId, { name: string; provider: string; effort?: 
     detail: 'La elección de esta guía para equilibrar coste y resultado en arquitectura y programación, y para contenido audiovisual en modo ahorro.',
   },
   sonnet: {
-    name: 'Sonnet 5.5', provider: 'Anthropic',
+    name: 'Sonnet 5.6', provider: 'Anthropic',
     detail: 'La elección de esta guía para tareas sencillas en el modo Sin límites.',
   },
   haiku: {
@@ -74,7 +74,7 @@ export const tasks: {
     description: 'Un commit, un pequeño cambio, un trámite. Hecho.',
     examples: ['Preparar un commit', 'Renombrar algo', 'Hacer un cambio sencillo'],
     choices: { balanced: 'haiku', unlimited: 'sonnet' },
-    note: 'Usa Sonnet 5.5 en Sin límites y Haiku 5.5 en Equilibrado o Modo ahorro.',
+    note: 'Usa Sonnet 5.6 en Sin límites y Haiku 5.5 en Equilibrado o Modo ahorro.',
   },
 ]
 

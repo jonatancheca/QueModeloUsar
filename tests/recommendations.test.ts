@@ -17,7 +17,7 @@ for (const task of tasks) {
       assert.equal(recommendation.id, expected[task.id][index])
       assert.ok(recommendation.name)
       if (recommendation.id === 'haiku' || recommendation.id === 'sonnet') {
-        assert.equal(recommendation.name, recommendation.id === 'haiku' ? 'Haiku 5.5' : 'Sonnet 5.5')
+        assert.equal(recommendation.name, recommendation.id === 'haiku' ? 'Haiku 5.5' : 'Sonnet 5.6')
         assert.equal(recommendation.provider, 'Anthropic')
         assert.equal(recommendation.effort, undefined)
       }
